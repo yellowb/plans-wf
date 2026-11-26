@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plans WF"
+  short_description: "Manage plans item workflows"
+  default_prompt: "Use $plans-wf to work on this plans item within my requested scope, recover the relevant decisions, and follow the applicable workflow."
